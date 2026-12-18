@@ -1,0 +1,21 @@
+DAY 1 - LIVE NAV API VALIDATION
+
+Total schemes requested: 6
+Successfully downloaded: 6
+Failed downloads: 0
+Matching schemes: 1
+Mismatched schemes: 5
+
+Scheme Verification:
+
+125497 - Expected HDFC Top 100; Actual SBI Small Cap.
+119551 - Expected SBI Bluechip; Actual Aditya Birla Sun Life Banking & PSU Debt.
+120503 - Expected ICICI Bluechip; Actual Axis ELSS Tax Saver.
+118632 - Expected Nippon Large Cap; Actual Nippon India Large Cap (MATCH).
+119092 - Expected Axis Bluechip; Actual HDFC Money Market.
+120841 - Expected Kotak Bluechip; Actual Quant Mid Cap.
+
+Conclusion:
+All six NAV datasets were successfully downloaded. Five AMFI codes returned unexpected scheme
+names. Original API data has been preserved. Mentor confirmation is required before changing
+ the assigned AMFI codes.

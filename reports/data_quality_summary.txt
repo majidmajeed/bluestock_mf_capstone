@@ -1,0 +1,46 @@
+DAY 1 - DATA QUALITY SUMMARY
+
+01_fund_master.csv: 40 rows, 15 columns, 0 missing values, 0 duplicates
+02_nav_history.csv: 46000 rows, 3 columns, 0 missing values, 0 duplicates
+03_aum_by_fubd_house.csv: 90 rows, 5 columns, 0 missing values, 0 duplicates
+04_monthly_sip_inflows.csv: 48 rows, 6 columns, 12 missing values, 0 duplicates
+05_category_inflows.csv: 144 rows, 3 columns, 0 missing values, 0 duplicates
+06_industry_folio_count.csv: 21 rows, 6 columns, 0 missing values, 0 duplicates
+07_scheme_performance.csv: 40 rows, 19 columns, 0 missing values, 0 duplicates
+08_investor_transactions.csv: 32778 rows, 13 columns, 0 missing values, 0 duplicates
+09_portfolio_holdings.csv: 322 rows, 8 columns, 0 missing values, 0 duplicates
+10_benchmark_indices.csv: 8050 rows, 3 columns, 0 missing values, 0 duplicates
+fund_house: 10 unique values
+category: 2 unique values
+sub_category: 12 unique values
+risk_category: 5 unique values
+Missing AMFI codes: set()
+Extra AMFI codes: set()
+AMFI validation: PASSED
+Duplicate NAV keys: 0
+Non-positive NAV values: 0
+
+LIVE NAV API VALIDATION
+
+Total schemes requested: 6
+Successfully downloaded: 6
+Failed downloads: 0
+Matching scheme names: 1
+Mismatched scheme names: 5
+
+AMFI Code Mismatches:
+
+125497: Expected HDFC Top 100; API returned SBI Small Cap Fund.
+119551: Expected SBI Bluechip; API returned Aditya Birla Sun Life Banking & PSU Debt Fund.
+120503: Expected ICICI Bluechip; API returned Axis ELSS Tax Saver Fund.
+119092: Expected Axis Bluechip; API returned HDFC Money Market Fund.
+120841: Expected Kotak Bluechip; API returned Quant Mid Cap Fund.
+
+AMFI code 118632 correctly corresponds to Nippon India Large Cap Fund.
+
+Conclusion:
+All six NAV datasets were successfully retrieved using the AMFI 
+codes specified in the internship instructions.
+However, five scheme identities differ from the expected names. The original API 
+data has been preserved without modification. Corrected AMFI codes require confirmation from 
+the project mentor before further analysis.
